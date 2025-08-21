@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Fun Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+            margin: 0; 
+            padding: 0; 
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: #fff;
+            padding: 2rem 3rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 0.5em;
+        }
+        button {
+            background: #66a6ff;
+            color: #fff;
+            border: none;
+            padding: 0.75em 1.5em;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1em;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #89f7fe;
+            color: #222;
+        }
+        #randomFact {
+            margin-top: 1.5em;
+            font-size: 1.1em;
+            color: #444;
+            min-height: 2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to a Random Page!</h1>
+        <p>Click the button to see a random fun fact:</p>
+        <button onclick="showRandomFact()">Show Random Fact</button>
+        <div id="randomFact"></div>
+    </div>
+    <script>
+        const facts = [
+            "Honey never spoils. Archaeologists have found edible honey in ancient tombs.",
+            "Bananas are berries, but strawberries are not.",
+            "A group of flamingos is called a 'flamboyance'.",
+            "Octopuses have three hearts.",
+            "The Eiffel Tower can be 15 cm taller during hot days.",
+            "There are more stars in the universe than grains of sand on Earth.",
+            "Wombat poop is cube-shaped.",
+            "Some turtles can breathe through their butts."
+        ];
+        function showRandomFact() {
+            const idx = Math.floor(Math.random() * facts.length);
+            document.getElementById('randomFact').textContent = facts[idx];
+        }
+    </script>
+</body>
+</html>
